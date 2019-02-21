@@ -2,4 +2,4 @@
 
 I wonder how I would add a block of code with an image.
 
-![example image](https://github.com/autoplot/dev/master/screen/20190214/IMG_20190214_074605272_6.png)
+![example image](https://github.com/autoplot/dev/raw/master/screen/20190214/IMG_20190214_074605272_7.png)
