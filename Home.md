@@ -1,6 +1,6 @@
 # Jeremy's Autoplot Cookbook
 
-I wonder how I would add a block of code with an image.
+This is one of the simplest Autoplot scripts you could write:
 
     result= ripples(100)+mod(findgen(100),2)
     plot( result )
