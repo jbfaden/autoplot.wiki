@@ -9,3 +9,8 @@ This is one of the simplest Autoplot scripts you could write:
 ![result image](https://github.com/jbfaden/autoplot/raw/master/exampleFile.png)
 
 [Second Page](Second-Cookbook-Page)
+
+~~~~~
+I have to check to see if this is treated like code.
+It should be.
+~~~~~
