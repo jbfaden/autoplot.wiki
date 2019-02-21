@@ -8,4 +8,4 @@ This is one of the simplest Autoplot scripts you could write:
 
 ![result image](https://github.com/jbfaden/autoplot/raw/master/exampleFile.png)
 
-[Second Page](Second-Cookbook-Page.md)
+[Second Page](Second-Cookbook-Page)
