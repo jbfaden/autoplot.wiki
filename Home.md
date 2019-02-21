@@ -1,5 +1,6 @@
 # Jeremy's Autoplot Cookbook
 
+## Here's an example script
 This is one of the simplest Autoplot scripts you could write:
 
     result= ripples(100)+mod(findgen(100),2)
