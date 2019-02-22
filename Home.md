@@ -14,7 +14,7 @@ plot( result )
 
 This script shows how the data is reformed to make a spectrogram with Time and LShell (sometimes called LvsT plot). This script shows how data is read in from two sources and combined.
 
-![result image2](https://github.com/jbfaden/autoplot/raw/master/resources/20190222_212603.png =100x20))
+![result image2](https://github.com/jbfaden/autoplot/raw/master/resources/20190222_212603.png))
 
 ~~~~~
 reset()
